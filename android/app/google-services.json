@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300895637267",
+    "project_id": "fasttrackmobile-ba978",
+    "storage_bucket": "fasttrackmobile-ba978.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300895637267:android:27d497be90898803cb54e6",
+        "android_client_info": {
+          "package_name": "com.fasttracknative"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj_467rGInfRM9UOXPZepfHX03AV1OyMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

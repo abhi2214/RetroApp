@@ -1,0 +1,455 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.fasttracknative"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->/home/umakant/Desktop/retroapp/android/app/src/debug/AndroidManifest.xml:5:5-77
+11-->/home/umakant/Desktop/retroapp/android/app/src/debug/AndroidManifest.xml:5:22-75
+12    <uses-permission android:name="android.permission.VIBRATE" />
+12-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:3:5-66
+12-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:3:22-63
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:4:5-80
+13-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:4:22-78
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:5:5-67
+14-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:5:22-64
+15    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+15-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:6:5-81
+15-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:6:22-78
+16    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+16-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:7:1-75
+16-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:7:18-72
+17    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+17-->[com.facebook.flipper:flipper:0.182.0] /home/umakant/.gradle/caches/transforms-3/426f122c987f1f036bd238635db2dd0e/transformed/jetified-flipper-0.182.0/AndroidManifest.xml:16:5-76
+17-->[com.facebook.flipper:flipper:0.182.0] /home/umakant/.gradle/caches/transforms-3/426f122c987f1f036bd238635db2dd0e/transformed/jetified-flipper-0.182.0/AndroidManifest.xml:16:22-73
+18    <uses-permission android:name="android.permission.WAKE_LOCK" />
+18-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:5-68
+18-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:22-65
+19    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+19-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:5-79
+19-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:22-76
+20    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+20-->[:react-native-call-log] /home/umakant/Desktop/retroapp/node_modules/react-native-call-log/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:5-72
+20-->[:react-native-call-log] /home/umakant/Desktop/retroapp/node_modules/react-native-call-log/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:22-69
+21    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+21-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:23:5-77
+21-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:23:22-74
+22    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" /> <!-- for android -->
+22-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:26:5-82
+22-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:26:22-79
+23    <!-- <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/> -->
+24    <!-- <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS"/> -->
+25    <!-- <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" /> -->
+26    <!-- <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" /> -->
+27    <!-- for Samsung -->
+28    <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+28-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:19:5-86
+28-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:19:22-83
+29    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" /> <!-- for htc -->
+29-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:20:5-87
+29-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:20:22-84
+30    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+30-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:23:5-81
+30-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:23:22-78
+31    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" /> <!-- for sony -->
+31-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:24:5-83
+31-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:24:22-80
+32    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+32-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:27:5-88
+32-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:27:22-85
+33    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" /> <!-- for apex -->
+33-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:28:5-92
+33-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:28:22-89
+34    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" /> <!-- for solid -->
+34-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:31:5-84
+34-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:31:22-81
+35    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" /> <!-- for huawei -->
+35-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:34:5-83
+35-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:34:22-80
+36    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+36-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:37:5-91
+36-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:37:22-88
+37    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+37-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:38:5-92
+37-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:38:22-89
+38    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" /> <!-- for ZUK -->
+38-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:39:5-93
+38-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:39:22-90
+39    <uses-permission android:name="android.permission.READ_APP_BADGE" /> <!-- for OPPO -->
+39-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:42:5-73
+39-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:42:22-70
+40    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+40-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:45:5-82
+40-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:45:22-79
+41    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" /> <!-- for EvMe -->
+41-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:46:5-83
+41-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:46:22-80
+42    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+42-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:49:5-88
+42-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:49:22-85
+43    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+43-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:50:5-89
+43-->[me.leolin:ShortcutBadger:1.1.22] /home/umakant/.gradle/caches/transforms-3/f7f46893296c338d87e67e856fdff849/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:50:22-86
+44
+45    <application
+45-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:9:5-28:19
+46        android:name="com.fasttracknative.MainApplication"
+46-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:10:7-38
+47        android:allowBackup="false"
+47-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:14:7-34
+48        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+48-->[androidx.core:core:1.8.0] /home/umakant/.gradle/caches/transforms-3/f91bddac5c5a1ea6f3ed77efc5a301a8/transformed/core-1.8.0/AndroidManifest.xml:24:18-86
+49        android:debuggable="true"
+50        android:icon="@mipmap/ic_launcher"
+50-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:12:7-41
+51        android:label="@string/app_name"
+51-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:11:7-39
+52        android:roundIcon="@mipmap/ic_launcher_round"
+52-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:13:7-52
+53        android:theme="@style/AppTheme"
+53-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:15:7-38
+54        android:usesCleartextTraffic="true" >
+54-->/home/umakant/Desktop/retroapp/android/app/src/debug/AndroidManifest.xml:8:9-44
+55        <activity
+55-->/home/umakant/Desktop/retroapp/android/app/src/debug/AndroidManifest.xml:11:9-111
+56            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+56-->/home/umakant/Desktop/retroapp/android/app/src/debug/AndroidManifest.xml:11:19-83
+57            android:exported="false" />
+57-->/home/umakant/Desktop/retroapp/android/app/src/debug/AndroidManifest.xml:11:84-108
+58        <activity
+58-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:16:7-27:18
+59            android:name="com.fasttracknative.MainActivity"
+59-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:17:9-37
+60            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+60-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:19:9-118
+61            android:exported="true"
+61-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:22:9-32
+62            android:label="@string/app_name"
+62-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:18:9-41
+63            android:launchMode="singleTask"
+63-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:20:9-40
+64            android:windowSoftInputMode="adjustResize" >
+64-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:21:9-51
+65            <intent-filter>
+65-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:23:9-26:25
+66                <action android:name="android.intent.action.MAIN" />
+66-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:24:13-65
+66-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:24:21-62
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:25:13-73
+68-->/home/umakant/Desktop/retroapp/android/app/src/main/AndroidManifest.xml:25:23-70
+69            </intent-filter>
+70        </activity>
+71
+72        <service
+72-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:9-14:40
+73            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService"
+73-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-103
+74            android:exported="false" />
+74-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-37
+75        <service
+75-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:15:9-21:19
+76            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService"
+76-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:13-95
+77            android:exported="false" >
+77-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:17:13-37
+78            <intent-filter>
+78-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:29
+79                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+79-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-78
+79-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:25-75
+80            </intent-filter>
+81        </service>
+82
+83        <receiver
+83-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:23:9-30:20
+84            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver"
+84-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-96
+85            android:exported="true"
+85-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:25:13-36
+86            android:permission="com.google.android.c2dm.permission.SEND" >
+86-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:13-73
+87            <intent-filter>
+87-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-29:29
+88                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+88-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:17-81
+88-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:25-78
+89            </intent-filter>
+90        </receiver>
+91
+92        <meta-data
+92-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:32:9-34:36
+93            android:name="firebase_messaging_auto_init_enabled"
+93-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:33:13-64
+94            android:value="true" />
+94-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:34:13-33
+95        <meta-data
+95-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:35:9-37:32
+96            android:name="com.google.firebase.messaging.default_notification_channel_id"
+96-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:36:13-89
+97            android:value="" />
+97-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:37:13-29
+98        <meta-data
+98-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:38:9-40:47
+99            android:name="com.google.firebase.messaging.default_notification_color"
+99-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:39:13-84
+100            android:resource="@color/white" />
+100-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-44
+101        <meta-data
+101-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:9-11:36
+102            android:name="app_data_collection_default_enabled"
+102-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-63
+103            android:value="true" />
+103-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-33
+104
+105        <service
+105-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:13:9-21:19
+106            android:name="com.google.firebase.components.ComponentDiscoveryService"
+106-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-84
+107            android:directBootAware="true"
+107-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:15:13-43
+108            android:exported="false" >
+108-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:13-37
+109            <meta-data
+109-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:85
+110                android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar"
+110-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-120
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:20:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:57:13-59:85
+113                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+113-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:58:17-122
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:59:17-82
+115            <meta-data
+115-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:60:13-62:85
+116                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+116-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:61:17-119
+117                android:value="com.google.firebase.components.ComponentRegistrar" />
+117-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:62:17-82
+118            <meta-data
+118-->[com.google.firebase:firebase-installations:17.2.0] /home/umakant/.gradle/caches/transforms-3/818bc5a1eac6d8ab9505505399cbae8e/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+119                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+119-->[com.google.firebase:firebase-installations:17.2.0] /home/umakant/.gradle/caches/transforms-3/818bc5a1eac6d8ab9505505399cbae8e/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+120                android:value="com.google.firebase.components.ComponentRegistrar" />
+120-->[com.google.firebase:firebase-installations:17.2.0] /home/umakant/.gradle/caches/transforms-3/818bc5a1eac6d8ab9505505399cbae8e/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+121            <meta-data
+121-->[com.google.firebase:firebase-installations:17.2.0] /home/umakant/.gradle/caches/transforms-3/818bc5a1eac6d8ab9505505399cbae8e/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+122                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+122-->[com.google.firebase:firebase-installations:17.2.0] /home/umakant/.gradle/caches/transforms-3/818bc5a1eac6d8ab9505505399cbae8e/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.firebase:firebase-installations:17.2.0] /home/umakant/.gradle/caches/transforms-3/818bc5a1eac6d8ab9505505399cbae8e/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+124            <meta-data
+124-->[com.google.firebase:firebase-common-ktx:20.4.2] /home/umakant/.gradle/caches/transforms-3/75674215fde5ca8f919c2418ed88ca0a/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:12:13-14:85
+125                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+125-->[com.google.firebase:firebase-common-ktx:20.4.2] /home/umakant/.gradle/caches/transforms-3/75674215fde5ca8f919c2418ed88ca0a/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:13:17-116
+126                android:value="com.google.firebase.components.ComponentRegistrar" />
+126-->[com.google.firebase:firebase-common-ktx:20.4.2] /home/umakant/.gradle/caches/transforms-3/75674215fde5ca8f919c2418ed88ca0a/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:14:17-82
+127            <meta-data
+127-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:35:13-37:85
+128                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+128-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:36:17-109
+129                android:value="com.google.firebase.components.ComponentRegistrar" />
+129-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:37:17-82
+130            <meta-data
+130-->[com.google.firebase:firebase-datatransport:18.1.7] /home/umakant/.gradle/caches/transforms-3/cff7a67ccafede266af2711d57aba36b/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:27:13-29:85
+131                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+131-->[com.google.firebase:firebase-datatransport:18.1.7] /home/umakant/.gradle/caches/transforms-3/cff7a67ccafede266af2711d57aba36b/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:28:17-115
+132                android:value="com.google.firebase.components.ComponentRegistrar" />
+132-->[com.google.firebase:firebase-datatransport:18.1.7] /home/umakant/.gradle/caches/transforms-3/cff7a67ccafede266af2711d57aba36b/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:29:17-82
+133        </service>
+134
+135        <provider
+135-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:23:9-27:38
+136            android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"
+136-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-88
+137            android:authorities="com.fasttracknative.reactnativefirebaseappinitprovider"
+137-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:25:13-86
+138            android:exported="false"
+138-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:13-37
+139            android:initOrder="99" />
+139-->[:react-native-firebase_app] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-35
+140        <provider
+140-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-16:20
+141            android:name="com.imagepicker.ImagePickerProvider"
+141-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-63
+142            android:authorities="com.fasttracknative.imagepickerprovider"
+142-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-71
+143            android:exported="false"
+143-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
+144            android:grantUriPermissions="true" >
+144-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-47
+145            <meta-data
+145-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-15:70
+146                android:name="android.support.FILE_PROVIDER_PATHS"
+146-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:14:17-67
+147                android:resource="@xml/imagepicker_provider_paths" />
+147-->[:react-native-image-picker] /home/umakant/Desktop/retroapp/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:15:17-67
+148        </provider>
+149
+150        <receiver
+150-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:29:9-40:20
+151            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+151-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:30:13-78
+152            android:exported="true"
+152-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:31:13-36
+153            android:permission="com.google.android.c2dm.permission.SEND" >
+153-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:32:13-73
+154            <intent-filter>
+154-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-29:29
+155                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+155-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:17-81
+155-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:25-78
+156            </intent-filter>
+157
+158            <meta-data
+158-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:37:13-39:40
+159                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+159-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:38:17-92
+160                android:value="true" />
+160-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:39:17-37
+161        </receiver>
+162        <!--
+163             FirebaseMessagingService performs security checks at runtime,
+164             but set to not exported to explicitly avoid allowing another app to call it.
+165        -->
+166        <service
+166-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:46:9-53:19
+167            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+167-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:47:13-82
+168            android:directBootAware="true"
+168-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:48:13-43
+169            android:exported="false" >
+169-->[com.google.firebase:firebase-messaging:23.4.0] /home/umakant/.gradle/caches/transforms-3/74fdd10bbadbbf4241ac03a51b2566d4/transformed/jetified-firebase-messaging-23.4.0/AndroidManifest.xml:49:13-37
+170            <intent-filter android:priority="-500" >
+170-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:29
+171                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+171-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-78
+171-->[:react-native-firebase_messaging] /home/umakant/Desktop/retroapp/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:25-75
+172            </intent-filter>
+173        </service>
+174
+175        <provider
+175-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:23:9-28:39
+176            android:name="com.google.firebase.provider.FirebaseInitProvider"
+176-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:24:13-77
+177            android:authorities="com.fasttracknative.firebaseinitprovider"
+177-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:25:13-72
+178            android:directBootAware="true"
+178-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:26:13-43
+179            android:exported="false"
+179-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:27:13-37
+180            android:initOrder="100" />
+180-->[com.google.firebase:firebase-common:20.4.2] /home/umakant/.gradle/caches/transforms-3/03f67cfbcf95f87693a92c0410f9793e/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:28:13-36
+181
+182        <activity
+182-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+183            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+183-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+184            android:excludeFromRecents="true"
+184-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+185            android:exported="false"
+185-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+186            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+186-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+187        <!--
+188            Service handling Google Sign-In user revocation. For apps that do not integrate with
+189            Google Sign-In, this service will never be started.
+190        -->
+191        <service
+191-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+192            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+192-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+193            android:exported="true"
+193-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+194            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+194-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+195            android:visibleToInstantApps="true" />
+195-->[com.google.android.gms:play-services-auth:20.7.0] /home/umakant/.gradle/caches/transforms-3/0da3cdb9584e89dc47782341d0fe303c/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+196
+197        <activity
+197-->[com.google.android.gms:play-services-base:18.1.0] /home/umakant/.gradle/caches/transforms-3/12164d3622d4ef4e46a4be48a1fd6501/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+198            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+198-->[com.google.android.gms:play-services-base:18.1.0] /home/umakant/.gradle/caches/transforms-3/12164d3622d4ef4e46a4be48a1fd6501/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+199            android:exported="false"
+199-->[com.google.android.gms:play-services-base:18.1.0] /home/umakant/.gradle/caches/transforms-3/12164d3622d4ef4e46a4be48a1fd6501/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+200            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+200-->[com.google.android.gms:play-services-base:18.1.0] /home/umakant/.gradle/caches/transforms-3/12164d3622d4ef4e46a4be48a1fd6501/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+201
+202        <meta-data
+202-->[com.google.android.gms:play-services-basement:18.2.0] /home/umakant/.gradle/caches/transforms-3/6ea5954c9161efc9a3dde92daf120e53/transformed/jetified-play-services-basement-18.2.0/AndroidManifest.xml:21:9-23:69
+203            android:name="com.google.android.gms.version"
+203-->[com.google.android.gms:play-services-basement:18.2.0] /home/umakant/.gradle/caches/transforms-3/6ea5954c9161efc9a3dde92daf120e53/transformed/jetified-play-services-basement-18.2.0/AndroidManifest.xml:22:13-58
+204            android:value="@integer/google_play_services_version" />
+204-->[com.google.android.gms:play-services-basement:18.2.0] /home/umakant/.gradle/caches/transforms-3/6ea5954c9161efc9a3dde92daf120e53/transformed/jetified-play-services-basement-18.2.0/AndroidManifest.xml:23:13-66
+205
+206        <provider
+206-->[androidx.emoji2:emoji2:1.2.0] /home/umakant/.gradle/caches/transforms-3/dfd315444c5e010cf3f48c1ecae621af/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+207            android:name="androidx.startup.InitializationProvider"
+207-->[androidx.emoji2:emoji2:1.2.0] /home/umakant/.gradle/caches/transforms-3/dfd315444c5e010cf3f48c1ecae621af/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+208            android:authorities="com.fasttracknative.androidx-startup"
+208-->[androidx.emoji2:emoji2:1.2.0] /home/umakant/.gradle/caches/transforms-3/dfd315444c5e010cf3f48c1ecae621af/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+209            android:exported="false" >
+209-->[androidx.emoji2:emoji2:1.2.0] /home/umakant/.gradle/caches/transforms-3/dfd315444c5e010cf3f48c1ecae621af/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+210            <meta-data
+210-->[androidx.emoji2:emoji2:1.2.0] /home/umakant/.gradle/caches/transforms-3/dfd315444c5e010cf3f48c1ecae621af/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+211                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+211-->[androidx.emoji2:emoji2:1.2.0] /home/umakant/.gradle/caches/transforms-3/dfd315444c5e010cf3f48c1ecae621af/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+212                android:value="androidx.startup" />
+212-->[androidx.emoji2:emoji2:1.2.0] /home/umakant/.gradle/caches/transforms-3/dfd315444c5e010cf3f48c1ecae621af/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+213            <meta-data
+213-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/umakant/.gradle/caches/transforms-3/add8748153c81371ec6beac3b3a624da/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+214                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+214-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/umakant/.gradle/caches/transforms-3/add8748153c81371ec6beac3b3a624da/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+215                android:value="androidx.startup" />
+215-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/umakant/.gradle/caches/transforms-3/add8748153c81371ec6beac3b3a624da/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+216        </provider>
+217
+218        <service
+218-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/umakant/.gradle/caches/transforms-3/ab252314d195d09aa24fb4c1cf22f56e/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:28:9-34:19
+219            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+219-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/umakant/.gradle/caches/transforms-3/ab252314d195d09aa24fb4c1cf22f56e/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:29:13-103
+220            android:exported="false" >
+220-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/umakant/.gradle/caches/transforms-3/ab252314d195d09aa24fb4c1cf22f56e/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:30:13-37
+221            <meta-data
+221-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/umakant/.gradle/caches/transforms-3/ab252314d195d09aa24fb4c1cf22f56e/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:31:13-33:39
+222                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+222-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/umakant/.gradle/caches/transforms-3/ab252314d195d09aa24fb4c1cf22f56e/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:32:17-94
+223                android:value="cct" />
+223-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/umakant/.gradle/caches/transforms-3/ab252314d195d09aa24fb4c1cf22f56e/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:33:17-36
+224        </service>
+225        <service
+225-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/umakant/.gradle/caches/transforms-3/950ba2b47f988011130e212c52fbeb44/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:26:9-30:19
+226            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+226-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/umakant/.gradle/caches/transforms-3/950ba2b47f988011130e212c52fbeb44/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:27:13-117
+227            android:exported="false"
+227-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/umakant/.gradle/caches/transforms-3/950ba2b47f988011130e212c52fbeb44/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:28:13-37
+228            android:permission="android.permission.BIND_JOB_SERVICE" >
+228-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/umakant/.gradle/caches/transforms-3/950ba2b47f988011130e212c52fbeb44/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:29:13-69
+229        </service>
+230
+231        <receiver
+231-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/umakant/.gradle/caches/transforms-3/950ba2b47f988011130e212c52fbeb44/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:32:9-34:40
+232            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+232-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/umakant/.gradle/caches/transforms-3/950ba2b47f988011130e212c52fbeb44/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:33:13-132
+233            android:exported="false" />
+233-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/umakant/.gradle/caches/transforms-3/950ba2b47f988011130e212c52fbeb44/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:34:13-37
+234
+235        <meta-data
+235-->[com.facebook.soloader:soloader:0.10.5] /home/umakant/.gradle/caches/transforms-3/2add1735ebfa5047b843e99834f8ccf7/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:12:9-14:37
+236            android:name="com.facebook.soloader.enabled"
+236-->[com.facebook.soloader:soloader:0.10.5] /home/umakant/.gradle/caches/transforms-3/2add1735ebfa5047b843e99834f8ccf7/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:13:13-57
+237            android:value="false" />
+237-->[com.facebook.soloader:soloader:0.10.5] /home/umakant/.gradle/caches/transforms-3/2add1735ebfa5047b843e99834f8ccf7/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:14:13-34
+238    </application>
+239
+240</manifest>

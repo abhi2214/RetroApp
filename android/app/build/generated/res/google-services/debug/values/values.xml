@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">912217299266</string>
+    <string name="google_api_key" translatable="false">AIzaSyCeeUzkA-CiQYHSdgd-cnEqVXxKUWQtTwg</string>
+    <string name="google_app_id" translatable="false">1:912217299266:android:4c40760fd6da517e0fd0db</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCeeUzkA-CiQYHSdgd-cnEqVXxKUWQtTwg</string>
+    <string name="google_storage_bucket" translatable="false">fasttrackapp-1fc9f.appspot.com</string>
+    <string name="project_id" translatable="false">fasttrackapp-1fc9f</string>
+</resources>
